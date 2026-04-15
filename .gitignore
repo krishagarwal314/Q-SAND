@@ -1,0 +1,55 @@
+# Root-level local tooling
+.codex
+.venv/
+.env
+.env.*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node / frontend
+node_modules/
+dist/
+dist-ssr/
+coverage/
+*.tsbuildinfo
+
+# Virtual environments inside project folders
+venv/
+ENV/
+env/
+
+# Model artifacts and runtime outputs
+models/
+*.pkl
+*.joblib
+*.log
+
+# Datasets and generated exports
+*.csv
+*.pdf
+
+# Archives and extraction leftovers
+*.zip
+__MACOSX/
+
+# Local helper assets not needed in the repo
+explaination/
+view_images.html
+
+# Duplicate zip extraction artifact
+NIS-fe/package-lock.json
